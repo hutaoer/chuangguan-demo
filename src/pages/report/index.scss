@@ -1,0 +1,295 @@
+.report {
+  min-height: 100vh;
+  background: #f8fafc;
+
+  .report-header {
+    position: relative;
+    padding-bottom: 40px;
+
+    .header-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 400px;
+      background: linear-gradient(180deg, #1e3a5f 0%, #2d4a6f 100%);
+      border-radius: 0 0 48px 48px;
+    }
+
+    .header-content {
+      position: relative;
+      text-align: center;
+      padding: 60px 32px 0;
+
+      .report-title {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 28px;
+        margin-bottom: 40px;
+        display: block;
+      }
+
+      .main-stats {
+        margin-bottom: 32px;
+
+        .accuracy-circle {
+          width: 200px;
+          height: 200px;
+          background: rgba(255, 255, 255, 0.15);
+          border-radius: 50%;
+          margin: 0 auto;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          backdrop-filter: blur(10px);
+
+          .accuracy-value {
+            font-size: 64px;
+            font-weight: 700;
+            color: #ff6b35;
+          }
+
+          .accuracy-label {
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 8px;
+          }
+        }
+      }
+
+      .topic-name {
+        display: block;
+        font-size: 36px;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 12px;
+      }
+
+      .report-date {
+        font-size: 24px;
+        color: rgba(255, 255, 255, 0.6);
+      }
+    }
+  }
+
+  .stats-section {
+    background: #fff;
+    margin: 0 32px;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    margin-top: -20px;
+    position: relative;
+
+    .stats-row {
+      display: flex;
+      justify-content: space-around;
+
+      .stat-item {
+        text-align: center;
+
+        .stat-value {
+          font-size: 48px;
+          font-weight: 700;
+          display: block;
+
+          &.correct { color: #22c55e; }
+          &.incorrect { color: #ef4444; }
+          &.total { color: #1e3a5f; }
+        }
+
+        .stat-label {
+          font-size: 24px;
+          color: #999;
+          margin-top: 8px;
+        }
+      }
+    }
+  }
+
+  .knowledge-section,
+  .summary-section,
+  .review-section {
+    margin: 32px;
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 24px;
+
+      .section-icon {
+        font-size: 40px;
+        margin-right: 16px;
+      }
+
+      .section-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: #1e3a5f;
+      }
+    }
+  }
+
+  .knowledge-section {
+    .knowledge-list {
+      background: #fff;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+
+      .knowledge-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #f0f0f0;
+
+        &:last-child {
+          margin-bottom: 0;
+          padding-bottom: 0;
+          border-bottom: none;
+        }
+
+        .knowledge-tag {
+          width: 40px;
+          height: 40px;
+          background: linear-gradient(135deg, #ff6b35 0%, #ff8f5a 100%);
+          color: #fff;
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 24px;
+          font-weight: 600;
+          margin-right: 16px;
+          flex-shrink: 0;
+        }
+
+        .knowledge-text {
+          font-size: 28px;
+          color: #666;
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+
+  .summary-section {
+    .summary-card {
+      background: linear-gradient(135deg, rgba(30, 58, 95, 0.05) 0%, rgba(45, 74, 111, 0.05) 100%);
+      border-radius: 24px;
+      padding: 28px;
+      border-left: 6px solid #ff6b35;
+
+      .summary-text {
+        font-size: 28px;
+        color: #666;
+        line-height: 1.8;
+      }
+    }
+  }
+
+  .review-section {
+    .review-item {
+      background: #fff;
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+      .review-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+
+        .review-number {
+          font-size: 26px;
+          font-weight: 600;
+          color: #1e3a5f;
+        }
+
+        .review-result {
+          padding: 6px 16px;
+          border-radius: 12px;
+          font-size: 24px;
+          font-weight: 500;
+
+          &.correct {
+            background: rgba(34, 197, 94, 0.1);
+            color: #22c55e;
+          }
+
+          &.incorrect {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+          }
+        }
+      }
+
+      .review-question {
+        font-size: 28px;
+        color: #333;
+        margin-bottom: 16px;
+        line-height: 1.6;
+      }
+
+      .review-answer {
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 16px;
+
+        .answer-label {
+          font-size: 24px;
+          font-weight: 600;
+          color: #1e3a5f;
+          margin-bottom: 8px;
+          display: block;
+        }
+
+        .answer-text {
+          font-size: 26px;
+          color: #666;
+          line-height: 1.6;
+        }
+      }
+    }
+  }
+
+  .bottom-actions {
+    display: flex;
+    gap: 24px;
+    padding: 32px;
+    padding-bottom: 60px;
+
+    .btn-share {
+      flex: 1;
+      background: linear-gradient(135deg, #ff6b35 0%, #ff8f5a 100%);
+      color: #fff;
+      border: none;
+      border-radius: 32px;
+      padding: 28px;
+      font-size: 32px;
+      font-weight: 600;
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+
+    .btn-restart {
+      flex: 1;
+      background: #fff;
+      color: #1e3a5f;
+      border: 2px solid #1e3a5f;
+      border-radius: 32px;
+      padding: 26px;
+      font-size: 32px;
+      font-weight: 500;
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}

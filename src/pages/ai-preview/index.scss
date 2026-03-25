@@ -1,0 +1,196 @@
+.ai-preview {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 32px;
+  padding-bottom: 200px;
+
+  &.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .loading-animation {
+      text-align: center;
+
+      .loading-icon {
+        font-size: 120px;
+        display: block;
+        margin-bottom: 32px;
+        animation: float 2s ease-in-out infinite;
+      }
+
+      .loading-text {
+        font-size: 32px;
+        color: #1e3a5f;
+        font-weight: 500;
+      }
+
+      .loading-dots {
+        display: inline-flex;
+        margin-left: 8px;
+
+        .dot {
+          font-size: 40px;
+          color: #1e3a5f;
+          animation: blink 1.4s infinite;
+
+          &:nth-child(2) {
+            animation-delay: 0.2s;
+          }
+
+          &:nth-child(3) {
+            animation-delay: 0.4s;
+          }
+        }
+      }
+    }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes blink {
+    0%, 20% { opacity: 0; }
+    40%, 100% { opacity: 1; }
+  }
+
+  .header-section {
+    margin-bottom: 40px;
+
+    .page-title {
+      display: block;
+      font-size: 40px;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin-bottom: 16px;
+    }
+
+    .page-desc {
+      font-size: 28px;
+      color: #666;
+    }
+  }
+
+  .framework-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    margin-bottom: 32px;
+
+    .framework-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 32px;
+
+      .framework-icon {
+        font-size: 64px;
+        margin-right: 20px;
+      }
+
+      .framework-title {
+        font-size: 36px;
+        font-weight: 700;
+        color: #1e3a5f;
+      }
+    }
+
+    .concepts-section {
+      margin-bottom: 32px;
+
+      .section-label {
+        display: block;
+        font-size: 26px;
+        color: #999;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .concepts-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+
+        .concept-tag {
+          background: rgba(30, 58, 95, 0.08);
+          color: #1e3a5f;
+          padding: 12px 24px;
+          border-radius: 16px;
+          font-size: 26px;
+        }
+      }
+    }
+
+    .summary-section {
+      margin-bottom: 32px;
+
+      .section-label {
+        display: block;
+        font-size: 26px;
+        color: #999;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .summary-text {
+        font-size: 28px;
+        color: #666;
+        line-height: 1.8;
+      }
+    }
+
+    .challenge-info {
+      display: flex;
+      justify-content: space-around;
+      background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(255, 143, 90, 0.1) 100%);
+      border-radius: 20px;
+      padding: 28px;
+
+      .info-item {
+        display: flex;
+        align-items: center;
+
+        .info-icon {
+          font-size: 32px;
+          margin-right: 8px;
+        }
+
+        .info-value {
+          font-size: 28px;
+          color: #1e3a5f;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .bottom-action {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 32px;
+    background: #fff;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+
+    .start-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #ff6b35 0%, #ff8f5a 100%);
+      color: #fff;
+      border: none;
+      border-radius: 32px;
+      padding: 32px;
+      font-size: 34px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(255, 107, 53, 0.3);
+
+      &:active {
+        transform: scale(0.98);
+      }
+    }
+  }
+}
